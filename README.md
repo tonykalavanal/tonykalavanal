@@ -1,8 +1,26 @@
 ## Hi, I'm Tony 👋
 
-Founder of **Teyome** in Halifax, Nova Scotia.
+<p>
+  <a href="https://teyome.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/teyome-dark.svg">
+      <img src="assets/teyome.svg" alt="Teyome" height="30">
+    </picture>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://homebaseplatform.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/homebase-dark.svg">
+      <img src="assets/homebase.svg" alt="Homebase" height="30">
+    </picture>
+  </a>
+</p>
 
-We're building **[Homebase](https://homebaseplatform.com)**, a product that keeps realtors on their clients’ phones: a branded community where the people they meet see their listings, updates and events.
+Co-Founder of **[Teyome](https://teyome.com)** in Halifax, Nova Scotia.
+
+We're building **[Homebase](https://homebaseplatform.com)**, a relationship tool for realtors. CRMs help you remember your leads; Homebase helps your leads remember you. Each realtor gets a branded community in the Homebase app that puts their listings, updates and events on the phones of the people they've met: past clients, event guests, people met once at an open house. No algorithm in between, and no other agents competing for attention.
+
+*Your next listing is someone you already know.*
 
 🌐 [homebaseplatform.com](https://homebaseplatform.com)
 
